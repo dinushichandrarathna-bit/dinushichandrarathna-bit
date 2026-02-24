@@ -32,7 +32,9 @@ I'm a finance student and former banking professional with over 10 years of expe
 💬 Let’s Connect
 • 	📍 Based in Helsinki, Finland
 • 	✉️ dinu_aw@yahoo.com
-• 	🌱 Currently learning: Python for Finance, Power BI, Swedish (B1)
+• 	🌱 Currently learning: Python for Finance, Swedish (B1)
+
+
 • 	💼 Open to trainee roles in Finance, Treasury, or Financial Analysis
 
 
